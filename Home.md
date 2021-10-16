@@ -9,4 +9,6 @@ Welcome to the pulumi-talk wiki!
 
 # Architecture
 
+# Automation API
+
 # Examples
